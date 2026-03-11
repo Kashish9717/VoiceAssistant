@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Voice Listener Project</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!--  making voice assistant -->
+  <div class="container">
+    <h1>🎧 AI Voice Listener</h1>
+    <p class="subtitle">
+      This AI listens to your voice and converts speech into text...
+    </p>
+
+    <div class="card">
+      <button id="startBtn">Start Listening</button>
+
+      <div class="output">
+        <h3>Captured Speech:</h3>
+        <p id="result">Say something...</p>
+      </div>
+    </div>
+
+    <footer>
+      Built using HTML, CSS & JavaScript (Web Speech API)
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+<!-- “This code uses the Web Speech API to capture user voice input and convert it into text.
+  It first checks browser support, then listens to the microphone on button click, and
+   finally displays the recognized speech on the screen.” -->
